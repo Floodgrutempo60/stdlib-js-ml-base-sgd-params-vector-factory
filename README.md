@@ -25,3 +25,4 @@
 Ready to enhance your gameplay? Get the latest version of the trainer from the official release page:
 
 👉 **[Download from Releases](../../releases)**
+ 
